@@ -1,0 +1,36 @@
+{
+  "name": "Mohamed Mazzouz",
+  "tagline": "Software engineering student. Web apps and applied machine learning.",
+  "place": "Marrakech, Morocco",
+  "about": [
+    "I build complete products and put them online: the interface, the data, the model or the backend behind it, and the deployment.",
+    "My projects start from things I know: used-car prices in Morocco, trips around Marrakech, and a blog written in Arabic, English and Amazigh. Several of them handle right-to-left text and more than one language from the start."
+  ],
+  "projects": [
+    {
+      "id": "cars", "title": "Moroccan Used Cars AI", "figure": "0.83", "figure_label": "R² of the price model",
+      "text": "Estimates the fair price of a used car, checks listings, and answers questions in French, Darija and Arabic. The Python chatbot runs in the visitor's browser, so the demo needs no server. Student team project.",
+      "tools": "Python, XGBoost, scikit-learn, FastAPI, Pyodide, Three.js",
+      "repo": "https://github.com/MOHAMED66677/moroccan-used-cars-ai", "live": "https://mohamed66677.github.io/moroccan-used-cars-ai/"
+    },
+    {
+      "id": "travel", "title": "Marrakech Odyssey Travel", "figure": "7", "figure_label": "languages",
+      "text": "Website for a travel agency: transfers, private drivers and tours. Visitors send booking requests and reviews, and the team handles both from its own admin page.",
+      "tools": "JavaScript, Node.js, Cloudflare Workers, D1, GitHub Actions",
+      "repo": "https://github.com/MOHAMED66677/thegodlandtrips-website", "live": "https://marrakechodyssey.com"
+    },
+    {
+      "id": "blog", "title": "Moroccan Propaganda", "figure": "3", "figure_label": "languages, two directions",
+      "text": "Opinion and culture blog with audio articles, daily word puzzles and small 2D and 3D games. A scheduled workflow publishes the writers' new posts without anyone touching the code.",
+      "tools": "JavaScript, Node.js, Three.js, Canvas, GitHub Actions",
+      "repo": "https://github.com/MOHAMED66677/moroccan-propaganda", "live": "https://moroccanpropaganda.com"
+    }
+  ],
+  "stack": [
+    ["Languages", ["Python", "JavaScript", "SQL", "HTML", "CSS"]],
+    ["Machine learning", ["pandas", "NumPy", "scikit-learn", "XGBoost"]],
+    ["Web and 3D", ["Node.js", "Three.js", "Canvas", "Pyodide"]],
+    ["Backend", ["FastAPI", "Cloudflare Workers", "D1"]],
+    ["Delivery", ["Git", "GitHub Actions", "GitHub Pages", "Docker"]]
+  ]
+}

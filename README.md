@@ -1,44 +1,25 @@
-# Mohamed Mazzouz
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-wide-dark.svg"><img src="assets/header-wide-light.svg" width="100%" alt="Mohamed Mazzouz. Software engineering student. Web apps and applied machine learning. Marrakech, Morocco."></picture>
 
-**Software engineering student in Marrakech, Morocco.** I build and ship complete products: web apps, applied machine learning and the small backends behind them.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/s-about-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/s-about-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/s-about-wide-dark.svg"><img src="assets/s-about-wide-light.svg" width="100%" alt="About"></picture>
 
-## Projects
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/about-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/about-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/about-wide-dark.svg"><img src="assets/about-wide-light.svg" width="100%" alt="I build complete products and put them online: the interface, the data, the model or the backend behind it, and the deployment. My projects start from things I know: used-car prices in Morocco, trips around Marrakech, and a blog written in Arabic, English and Amazigh. Several of them handle right-to-left text and more than one language from the start."></picture>
 
-### [Moroccan Used Cars AI](https://github.com/MOHAMED66677/moroccan-used-cars-ai) · [Live demo](https://mohamed66677.github.io/moroccan-used-cars-ai/)
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/s-projects-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/s-projects-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/s-projects-wide-dark.svg"><img src="assets/s-projects-wide-light.svg" width="100%" alt="Projects"></picture>
 
-Estimates the fair price of a used car in Morocco, checks listings, and answers questions in French, Darija and Arabic. Student team project.
+<a href="https://mohamed66677.github.io/moroccan-used-cars-ai/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cars-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/cars-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cars-wide-dark.svg"><img src="assets/cars-wide-light.svg" width="100%" alt="Moroccan Used Cars AI. Estimates the fair price of a used car, checks listings, and answers questions in French, Darija and Arabic. The Python chatbot runs in the visitor&#x27;s browser, so the demo needs no server. Student team project. 0.83 R² of the price model. Built with Python, XGBoost, scikit-learn, FastAPI, Pyodide, Three.js."></picture></a>
 
-- XGBoost price model trained on about 72,000 cleaned listings: R² 0.83, median error 7%
-- Chatbot with 10 intents, 96% accuracy on 100 held-out messages written by the team
-- The online demo has no server: the Python chatbot runs in the browser through Pyodide
+**[Live site](https://mohamed66677.github.io/moroccan-used-cars-ai/)** &nbsp;·&nbsp; **[Source code](https://github.com/MOHAMED66677/moroccan-used-cars-ai)**
 
-`Python` `scikit-learn` `XGBoost` `FastAPI` `Pyodide` `Three.js`
+<a href="https://marrakechodyssey.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/travel-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/travel-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/travel-wide-dark.svg"><img src="assets/travel-wide-light.svg" width="100%" alt="Marrakech Odyssey Travel. Website for a travel agency: transfers, private drivers and tours. Visitors send booking requests and reviews, and the team handles both from its own admin page. 7 languages. Built with JavaScript, Node.js, Cloudflare Workers, D1, GitHub Actions."></picture></a>
 
-### [Marrakech Odyssey Travel](https://github.com/MOHAMED66677/thegodlandtrips-website) · [Live site](https://marrakechodyssey.com)
+**[Live site](https://marrakechodyssey.com)** &nbsp;·&nbsp; **[Source code](https://github.com/MOHAMED66677/thegodlandtrips-website)**
 
-Multilingual website for a travel agency: airport transfers, private drivers and tours around Marrakech.
+<a href="https://moroccanpropaganda.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/blog-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/blog-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/blog-wide-dark.svg"><img src="assets/blog-wide-light.svg" width="100%" alt="Moroccan Propaganda. Opinion and culture blog with audio articles, daily word puzzles and small 2D and 3D games. A scheduled workflow publishes the writers&#x27; new posts without anyone touching the code. 3 languages, two directions. Built with JavaScript, Node.js, Three.js, Canvas, GitHub Actions."></picture></a>
 
-- Static site generated by a custom Node.js build and deployed with GitHub Actions
-- Booking requests, moderated reviews and an admin page on a Cloudflare Worker with a D1 database
-- Rate limiting, origin checks and automatic deletion of old requests
+**[Live site](https://moroccanpropaganda.com)** &nbsp;·&nbsp; **[Source code](https://github.com/MOHAMED66677/moroccan-propaganda)**
 
-`JavaScript` `Node.js` `Cloudflare Workers` `D1 (SQL)` `GitHub Actions`
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/s-stack-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/s-stack-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/s-stack-wide-dark.svg"><img src="assets/s-stack-wide-light.svg" width="100%" alt="Stack"></picture>
 
-### [Moroccan Propaganda](https://github.com/MOHAMED66677/moroccan-propaganda) · [Live site](https://moroccanpropaganda.com)
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-wide-dark.svg"><img src="assets/stack-wide-light.svg" width="100%" alt="Stack. Languages: Python, JavaScript, SQL, HTML, CSS. Machine learning: pandas, NumPy, scikit-learn, XGBoost. Web and 3D: Node.js, Three.js, Canvas, Pyodide. Backend: FastAPI, Cloudflare Workers, D1. Delivery: Git, GitHub Actions, GitHub Pages, Docker."></picture>
 
-Moroccan opinion and culture blog in Arabic, English and Amazigh, with audio articles and browser games.
-
-- Custom static site generator that handles right-to-left and left-to-right pages, RSS and a sitemap
-- Scheduled GitHub Actions workflow that publishes writers' new posts and generates Arabic audio
-- Daily word puzzles plus 2D canvas and 3D Three.js games
-
-`JavaScript` `Node.js` `Three.js` `Canvas` `GitHub Actions`
-
-## Tech stack
-
-| Area | Tools |
-|---|---|
-| Languages | Python, JavaScript, SQL, HTML, CSS |
-| Machine learning | pandas, NumPy, scikit-learn, XGBoost |
-| Web and backend | FastAPI, Node.js, Cloudflare Workers, Three.js |
-| Delivery | Git, GitHub Actions, GitHub Pages, Docker |
+<!-- Made by build.py from profile.json: edit the JSON, then run python build.py -->
