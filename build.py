@@ -18,8 +18,8 @@ HERE = Path(__file__).parent
 DATA = json.loads((HERE / "profile.json").read_text("utf-8"))
 CARS = json.loads((HERE / "cars_sample.json").read_text("utf-8"))   # [age in years, price in DH]
 THEMES = {
-    "light": dict(ink="#1f2328", soft="#59636e", line="#d1d9e0", accent="#b4451f"),
-    "dark": dict(ink="#f0f6fc", soft="#9198a1", line="#3d444d", accent="#f0875a"),
+    "light": dict(ink="#1f2328", soft="#59636e", line="#d1d9e0", accent="#2f5fd0"),
+    "dark": dict(ink="#f0f6fc", soft="#9198a1", line="#3d444d", accent="#7ea2f5"),
 }
 SIZES = {"wide": 880, "narrow": 400}
 
