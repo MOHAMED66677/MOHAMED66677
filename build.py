@@ -184,7 +184,7 @@ def main():
           image("s-projects", section(2, "Projects"), "Projects")]
     for p in DATA["projects"]:
         pic = image(p["id"], project(p), f'{p["title"]}. {p["text"]} {p["figure"]} {p["figure_label"]}. Built with {p["tools"]}.')
-        md.append(f'<a href="{p["live"]}">{pic}</a>\n\n**[Live site]({p["live"]})** &nbsp;·&nbsp; **[Source code]({p["repo"]})**')
+        md.append(f'<a href="{p["live"]}">{pic}</a>\n\n**[{p.get("live_label", "Live site")}]({p["live"]})** &nbsp;·&nbsp; **[Source code]({p["repo"]})**')
     md += [image("s-stack", section(3, "Stack"), "Stack"),
            image("stack", stack, "Stack. " + ". ".join(f"{n}: {', '.join(v)}" for n, v in DATA["stack"]) + ".")]
     (HERE / "README.md").write_text("\n\n".join(md) + "\n\n<!-- Made by build.py from profile.json: edit the JSON, then run python build.py -->\n", "utf-8", newline="\n")

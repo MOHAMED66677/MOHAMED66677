@@ -6,6 +6,10 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/s-projects-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/s-projects-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/s-projects-wide-dark.svg"><img src="assets/s-projects-wide-light.svg" width="100%" alt="Projects"></picture>
 
+<a href="https://github.com/MOHAMED66677/voice-pilot/blob/main/docs/demo.mp4"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/voice-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/voice-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/voice-wide-dark.svg"><img src="assets/voice-wide-light.svg" width="100%" alt="voice-pilot. Control a Windows PC by voice. You talk to Claude as in a phone call, and it opens programs, clicks, types and draws while you watch. Speech becomes text on the PC itself, and sending or deleting asks first. 17 tools for Claude. Built with Rust, Claude Code, MCP, sherpa-onnx, Windows UI Automation."></picture></a>
+
+**[Demo video](https://github.com/MOHAMED66677/voice-pilot/blob/main/docs/demo.mp4)** &nbsp;·&nbsp; **[Source code](https://github.com/MOHAMED66677/voice-pilot)**
+
 <a href="https://mohamed66677.github.io/moroccan-used-cars-ai/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cars-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/cars-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cars-wide-dark.svg"><img src="assets/cars-wide-light.svg" width="100%" alt="Moroccan Used Cars AI. Estimates the fair price of a used car, checks listings, and answers questions in French, Darija and Arabic. The Python chatbot runs in the visitor&#x27;s browser, so the demo needs no server. Student team project. 0.83 R² of the price model. Built with Python, XGBoost, scikit-learn, FastAPI, Pyodide, Three.js."></picture></a>
 
 **[Live site](https://mohamed66677.github.io/moroccan-used-cars-ai/)** &nbsp;·&nbsp; **[Source code](https://github.com/MOHAMED66677/moroccan-used-cars-ai)**

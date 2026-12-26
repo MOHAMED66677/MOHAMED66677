@@ -8,6 +8,12 @@
   ],
   "projects": [
     {
+      "id": "voice", "title": "voice-pilot", "figure": "17", "figure_label": "tools for Claude",
+      "text": "Control a Windows PC by voice. You talk to Claude as in a phone call, and it opens programs, clicks, types and draws while you watch. Speech becomes text on the PC itself, and sending or deleting asks first.",
+      "tools": "Rust, Claude Code, MCP, sherpa-onnx, Windows UI Automation",
+      "repo": "https://github.com/MOHAMED66677/voice-pilot", "live": "https://github.com/MOHAMED66677/voice-pilot/blob/main/docs/demo.mp4", "live_label": "Demo video"
+    },
+    {
       "id": "cars", "title": "Moroccan Used Cars AI", "figure": "0.83", "figure_label": "R² of the price model",
       "text": "Estimates the fair price of a used car, checks listings, and answers questions in French, Darija and Arabic. The Python chatbot runs in the visitor's browser, so the demo needs no server. Student team project.",
       "tools": "Python, XGBoost, scikit-learn, FastAPI, Pyodide, Three.js",
