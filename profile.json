@@ -33,7 +33,7 @@
     }
   ],
   "stack": [
-    ["Languages", ["Python", "JavaScript", "SQL", "HTML", "CSS"]],
+    ["Languages", ["Python", "JavaScript", "Rust", "SQL", "HTML", "CSS"]],
     ["Machine learning", ["pandas", "NumPy", "scikit-learn", "XGBoost"]],
     ["Web and 3D", ["Node.js", "Three.js", "Canvas", "Pyodide"]],
     ["Backend", ["FastAPI", "Cloudflare Workers", "D1"]],
